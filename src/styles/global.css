@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-indigo: #4F46E5;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@media print {
+  @page {
+    size: 6in 9in;
+    margin: 0.875in 0.75in;
+  }
+  
+  .no-print { display: none !important; }
+  .chapter { page-break-before: always; }
+  .scene-break { page-break-inside: avoid; }
+}
